@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KF Collections - Contact</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+  background: linear-gradient(135deg,#052e16,#3f2a1d);
+}
+
+.card{
+  transition: 0.4s ease;
+}
+.card:hover{
+  transform: translateY(-8px) scale(1.02);
+}
+
+.glass{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+}
+</style>
+</head>
+
+<body class="text-white">
+
+<!-- HEADER -->
+<header class="fixed top-0 w-full bg-black/50 backdrop-blur-md shadow-lg z-50">
+  <div class="flex justify-between items-center p-4 px-6">
+    <h1 class="text-2xl font-bold text-green-400">KF Collections</h1>
+
+    <nav class="hidden md:flex space-x-4 text-sm">
+      <a href="index.html" class="hover:text-green-400">Home</a>
+      <a href="signup-login.html">Login & Sign Up</a>
+      
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="text-green-300">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="pt-32 text-center px-4">
+  <h2 class="text-4xl font-bold text-green-300 animate-pulse">
+    Contact Us
+  </h2>
+  <p class="text-yellow-100 mt-2">
+    We are here to help you 24/7
+  </p>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto mt-6">
+
+<!-- FORM -->
+<div class="glass p-6 rounded-2xl shadow-lg card">
+
+  <h3 class="text-2xl font-bold text-green-300 mb-4">Send Message</h3>
+
+  <input type="text" placeholder="Your Name"
+    class="w-full p-3 mb-3 rounded bg-black/40 outline-none">
+
+  <input type="email" placeholder="Your Email"
+    class="w-full p-3 mb-3 rounded bg-black/40 outline-none">
+
+  <textarea placeholder="Your Message"
+    class="w-full p-3 mb-3 rounded bg-black/40 outline-none h-32"></textarea>
+
+  <button onclick="chatOpen()"
+    class="w-full bg-green-700 hover:bg-green-900 p-3 rounded transition">
+    Send Message
+  </button>
+
+</div>
+
+
+<!-- INFO BOX -->
+<div class="glass p-6 rounded-2xl shadow-lg card">
+
+  <h3 class="text-2xl font-bold text-yellow-200 mb-4">Contact Info</h3>
+
+  <p class="text-sm text-yellow-100 mb-2">📍 Location: Pakistan</p>
+  <p class="text-sm text-yellow-100 mb-2">📞 Phone: +92 3296544448</p>
+  <p class="text-sm text-yellow-100 mb-2">📧 Email: kanezooshehzadi@gmail.com</p>
+
+  <button onclick="chatOpen()" target="_blank"
+     class="block mt-4 text-center bg-green-600 hover:bg-green-800 p-3 rounded transition">
+     Chat on WhatsApp
+  </button>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center p-6 bg-black/60 mt-10">
+  © 2026 KF Collections | All Rights Reserved
+</footer>
+
+
+<!-- JS -->
+<script>
+function sendMessage(){
+  alert("Message sent successfully (demo only - no backend connected)");
+}
+function chatOpen(){
+
+  window.open("https://wa.me/923296544448","_blank");
+
+}
+</script>
+
+</body>
+</html>

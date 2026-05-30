@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KF Collections - Services</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+  background: linear-gradient(135deg,#052e16,#3f2a1d);
+}
+
+/* card animation */
+.card{
+  transition: 0.4s ease;
+}
+.card:hover{
+  transform: translateY(-10px) scale(1.03);
+}
+
+/* glass effect */
+.glass{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+}
+</style>
+</head>
+
+<body class="text-white">
+
+<!-- HEADER -->
+<header class="fixed top-0 w-full bg-black/50 backdrop-blur-md shadow-lg z-50">
+  <div class="flex justify-between items-center p-4 px-6">
+    <h1 class="text-2xl font-bold text-green-400">KF Collections</h1>
+
+    <nav class="hidden md:flex space-x-4 text-sm">
+      <a href="index.html" class="hover:text-green-400">Home</a>
+      <a href="signup-login.html">Login & Sign Up</a>
+      <a href="services.html" class="text-green-300">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="pt-32 text-center">
+  <h2 class="text-4xl font-bold text-green-300 animate-pulse">
+    Our Services
+  </h2>
+  <p class="text-yellow-100 mt-2">
+    Premium Fashion & Digital Services by KF Collections
+  </p>
+</section>
+
+
+<!-- SERVICES -->
+<section class="p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+
+  <div class="card glass p-6 rounded-2xl shadow-lg text-center">
+    <h3 class="text-xl font-bold text-green-300">Online Shopping</h3>
+    <p class="text-sm mt-2 text-yellow-100">
+      Buy premium fashion products with fast delivery.
+    </p>
+  </div>
+
+  <div class="card glass p-6 rounded-2xl shadow-lg text-center">
+    <h3 class="text-xl font-bold text-green-300">Custom Orders</h3>
+    <p class="text-sm mt-2 text-yellow-100">
+      Personalized clothing design on demand.
+    </p>
+  </div>
+
+  <div class="card glass p-6 rounded-2xl shadow-lg text-center">
+    <h3 class="text-xl font-bold text-green-300">Fast Delivery</h3>
+    <p class="text-sm mt-2 text-yellow-100">
+      Quick delivery across all major cities.
+    </p>
+  </div>
+
+  <div class="card glass p-6 rounded-2xl shadow-lg text-center">
+    <h3 class="text-xl font-bold text-green-300">24/7 Support</h3>
+    <p class="text-sm mt-2 text-yellow-100">
+      Customer support available anytime.
+    </p>
+  </div>
+
+  <div class="card glass p-6 rounded-2xl shadow-lg text-center">
+    <h3 class="text-xl font-bold text-green-300">Secure Payment</h3>
+    <p class="text-sm mt-2 text-yellow-100">
+      Safe and encrypted transactions.
+    </p>
+  </div>
+
+  <div class="card glass p-6 rounded-2xl shadow-lg text-center">
+    <h3 class="text-xl font-bold text-green-300">Easy Returns</h3>
+    <p class="text-sm mt-2 text-yellow-100">
+      Hassle-free return policy.
+    </p>
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center p-6 bg-black/60 mt-10">
+  © 2026 KF Collections | All Rights Reserved
+</footer>
+
+</body>
+</html>

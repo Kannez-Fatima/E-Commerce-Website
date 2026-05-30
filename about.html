@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KF Collections - About</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+  background: linear-gradient(135deg,#052e16,#3f2a1d);
+}
+
+/* card animation */
+.card{
+  transition: 0.4s ease;
+}
+.card:hover{
+  transform: translateY(-8px) scale(1.03);
+}
+
+/* glass effect */
+.glass{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+}
+</style>
+</head>
+
+<body class="text-white">
+
+<!-- HEADER -->
+<header class="fixed top-0 w-full bg-black/50 backdrop-blur-md shadow-lg z-50">
+  <div class="flex justify-between items-center p-4 px-6">
+    <h1 class="text-2xl font-bold text-green-400">KF Collections</h1>
+
+    <nav class="hidden md:flex space-x-4 text-sm">
+      <a href="index.html" class="hover:text-green-400">Home</a>
+      <a href="signup-login.html">Login & Sign Up</a>
+      <a href="services.html">Services</a>
+      <a href="about.html" class="text-green-300">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="pt-32 text-center px-4">
+  <h2 class="text-4xl font-bold text-green-300 animate-pulse">
+    About KF Collections
+  </h2>
+  <p class="text-yellow-100 mt-2">
+    A modern fashion brand built with passion & style
+  </p>
+</section>
+
+
+<!-- ABOUT STORY -->
+<section class="p-6 max-w-4xl mx-auto mt-6 glass rounded-2xl shadow-lg">
+  <h3 class="text-2xl font-bold text-green-300 mb-3">Our Story</h3>
+  <p class="text-yellow-100 text-sm leading-relaxed">
+    KF Collections is a modern e-commerce fashion brand focused on premium clothing,
+    accessories, and lifestyle products. We aim to provide high-quality products
+    with modern design, fast delivery, and customer satisfaction.
+    <br><br>
+    Our mission is to make fashion accessible, affordable, and stylish for everyone.
+  </p>
+</section>
+
+
+<!-- STATS -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-4 p-6 mt-6 text-center">
+
+  <div class="card glass p-6 rounded-xl">
+    <h2 class="text-3xl font-bold text-green-300" id="s1">0</h2>
+    <p class="text-sm text-yellow-100">Products</p>
+  </div>
+
+  <div class="card glass p-6 rounded-xl">
+    <h2 class="text-3xl font-bold text-green-300" id="s2">0</h2>
+    <p class="text-sm text-yellow-100">Happy Customers</p>
+  </div>
+
+  <div class="card glass p-6 rounded-xl">
+    <h2 class="text-3xl font-bold text-green-300" id="s3">0</h2>
+    <p class="text-sm text-yellow-100">Orders Delivered</p>
+  </div>
+
+  <div class="card glass p-6 rounded-xl">
+    <h2 class="text-3xl font-bold text-green-300" id="s4">0</h2>
+    <p class="text-sm text-yellow-100">Support</p>
+  </div>
+
+</section>
+
+
+<!-- TEAM -->
+<section class="p-6 mt-6">
+  <h3 class="text-center text-2xl font-bold text-green-300 mb-6">Our Team</h3>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    <div class="card glass p-6 rounded-2xl text-center">
+      <h4 class="font-bold text-green-300">Founder</h4>
+      <p class="text-yellow-100 text-sm mt-2">Vision & Strategy</p>
+    </div>
+
+    <div class="card glass p-6 rounded-2xl text-center">
+      <h4 class="font-bold text-green-300">Designer</h4>
+      <p class="text-yellow-100 text-sm mt-2">Creative Fashion Design</p>
+    </div>
+
+    <div class="card glass p-6 rounded-2xl text-center">
+      <h4 class="font-bold text-green-300">Developer</h4>
+      <p class="text-yellow-100 text-sm mt-2">Website & System Build</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center p-6 bg-black/60 mt-10">
+  © 2026 KF Collections | All Rights Reserved
+</footer>
+
+
+<!-- ANIMATION JS -->
+<script>
+function animateCounter(id, end){
+  let el = document.getElementById(id);
+  let count = 0;
+
+  let interval = setInterval(()=>{
+    count++;
+    el.innerText = count;
+
+    if(count >= end){
+      clearInterval(interval);
+    }
+  }, 20);
+}
+
+animateCounter("s1", 500);
+animateCounter("s2", 1200);
+animateCounter("s3", 980);
+animateCounter("s4", 24);
+</script>
+
+</body>
+</html>
